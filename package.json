@@ -23,10 +23,11 @@
     "tsup": "^8.3.0",
     "typescript": "^5.7.2",
     "bun-match-svg": "^0.0.17",
-    "zod": "3"
+    "zod": "^4.6.6"
   },
   "peerDependencies": {
-    "format-si-unit": "*"
+    "format-si-unit": "*",
+    "zod": "^4.6.6"
   },
   "description": "Definitions for the tscircuit intermediary JSON format",
   "files": [
