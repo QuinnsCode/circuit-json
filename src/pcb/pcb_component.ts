@@ -79,7 +79,7 @@ export const pcb_component = z
         "Location of pin 1 on the unrotated, top-view component footprint",
       ),
     supplier_pin1_location_map: z
-      .record(supplier_name, pcb_pin1_location)
+      .partialRecord(supplier_name, pcb_pin1_location)
       .optional()
       .describe(
         "Pin 1 location for each supplier's unrotated, top-view footprint",

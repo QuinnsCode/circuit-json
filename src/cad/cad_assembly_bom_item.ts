@@ -15,7 +15,7 @@ export const cad_assembly_bom_item = z
     source_component_id: z.string().min(1).optional(),
     cad_component_ids: z.array(z.string().min(1)).optional(),
     supplier_part_numbers: z
-      .record(supplier_name, z.array(z.string()))
+      .partialRecord(supplier_name, z.array(z.string()))
       .optional(),
     purchase_urls: z
       .array(

@@ -23,7 +23,7 @@ export const pcb_preflight_routing_error = base_circuit_json_error.extend({
   pcb_component_ids: z.array(z.string()).optional(),
   pcb_port_ids: z.array(z.string()).optional(),
   related_error_ids: z.array(z.string()).optional(),
-  measurements: z.record(z.number().finite()).optional(),
+  measurements: z.record(z.string(), z.number().finite()).optional(),
 })
 
 export type PcbPreflightRoutingErrorInput = z.input<

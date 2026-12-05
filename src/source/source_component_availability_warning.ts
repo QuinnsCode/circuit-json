@@ -19,7 +19,7 @@ export const source_component_availability_warning = z
     source_component_id: z.string(),
     subcircuit_id: z.string().optional(),
     supplier_name,
-    supplier_part_numbers: z.array(z.string()).nonempty(),
+    supplier_part_numbers: z.tuple([z.string()], z.string()),
   })
   .describe(
     "Warning emitted when no supplier alternative can be confirmed in stock. Availability may be unknown or change over time.",
