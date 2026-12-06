@@ -122,6 +122,18 @@ test("pcb_via allows source and subcircuit connectivity references", () => {
   expect(via.source_net_id).toBe("source_net_1")
 })
 
+test("pcb_via converts default dimensions to numbers", () => {
+  const via = pcb_via.parse({
+    type: "pcb_via",
+    x: 1,
+    y: 2,
+    layers: ["top", "bottom"],
+  })
+
+  expect(via.outer_diameter).toBeCloseTo(0.6)
+  expect(via.hole_diameter).toBeCloseTo(0.25)
+})
+
 test("any_circuit_element includes pcb_via connectivity references", () => {
   const via = any_circuit_element.parse({
     type: "pcb_via",
